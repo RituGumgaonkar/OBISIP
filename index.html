@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Nova | Smart AI Solutions</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Prevent sticky header from covering sections */
+        section {
+            scroll-margin-top: 80px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #172033;
+            background: #f7f9fc;
+        }
+
+        /* ================= NAVIGATION ================= */
+
+        header {
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar {
+            max-width: 1150px;
+            margin: auto;
+            padding: 18px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #3157d5;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #172033;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #3157d5;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 650px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 80px 20px;
+
+            background:
+                radial-gradient(circle at top left, #dce7ff, transparent 35%),
+                radial-gradient(circle at bottom right, #e8ddff, transparent 35%),
+                #f7f9fc;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .tagline {
+            color: #3157d5;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 70px;
+            line-height: 1.05;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #3157d5;
+        }
+
+        .hero-text {
+            max-width: 650px;
+            margin: 0 auto 35px;
+            color: #5c667a;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* ================= BUTTONS ================= */
+
+        .cta-button {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #3157d5;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #2445b5;
+            transform: translateY(-3px);
+        }
+
+        /* ================= FEATURES ================= */
+
+        .features {
+            max-width: 1150px;
+            margin: auto;
+            padding: 100px 25px;
+            text-align: center;
+        }
+
+        .section-heading p,
+        .section-label,
+        .contact > p {
+            color: #3157d5;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .section-heading h2 {
+            font-size: 42px;
+            margin-bottom: 50px;
+        }
+
+        .feature-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            color: #667085;
+            line-height: 1.6;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about {
+            background: #172033;
+            color: white;
+            padding: 100px 25px;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .about h2 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .about-text {
+            max-width: 700px;
+            color: #c7cedd;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            text-align: center;
+            padding: 100px 25px;
+            background: white;
+        }
+
+        .contact h2 {
+            font-size: 45px;
+            margin-bottom: 35px;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #101624;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .footer-logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            color: #aeb6c6;
+            margin: 5px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 48px;
+            }
+
+            .hero-text {
+                font-size: 16px;
+            }
+
+            .feature-container {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading h2 {
+                font-size: 35px;
+            }
+
+            .about h2 {
+                font-size: 38px;
+            }
+
+            .contact h2 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                AI NOVA
+            </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        </nav>
+    </header>
+
+
+    <!-- ================= HOME ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">
+                INTELLIGENCE FOR A SMARTER FUTURE
+            </p>
+
+            <h1>
+                Build Smarter.<br>
+                Think <span>Beyond.</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover intelligent AI solutions designed to simplify
+                your work, improve productivity, and turn ideas into reality.
+            </p>
+
+            <a href="#features" class="cta-button">
+                Explore AI
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <section id="features" class="features">
+
+        <div class="section-heading">
+
+            <p>WHAT WE OFFER</p>
+
+            <h2>Powerful AI Features</h2>
+
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+
+                <div class="icon">🤖</div>
+
+                <h3>AI Powered</h3>
+
+                <p>
+                    Intelligent technology that helps you solve
+                    problems and make smarter decisions.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="icon">⚡</div>
+
+                <h3>Fast & Efficient</h3>
+
+                <p>
+                    Save time with fast and efficient solutions
+                    designed for modern users.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="icon">🔒</div>
+
+                <h3>Secure</h3>
+
+                <p>
+                    Designed with responsible and secure AI
+                    practices to protect your information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <div class="about-content">
+
+            <p class="section-label">
+                ABOUT AI NOVA
+            </p>
+
+            <h2>
+                Making AI Simple<br>
+                and Accessible.
+            </h2>
+
+            <p class="about-text">
+                AI Nova is a concept platform focused on making
+                Artificial Intelligence simple, useful, and accessible.
+                Our goal is to help users explore modern AI solutions
+                through an intuitive digital experience.
+            </p>
+
+            <a href="#contact" class="cta-button">
+                Learn More
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact">
+
+        <p>
+            START YOUR JOURNEY
+        </p>
+
+        <h2>
+            Ready to explore<br>
+            the future of AI?
+        </h2>
+
+        <a href="mailto:contact@ainova.com" class="cta-button">
+            Get Started
+        </a>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            AI NOVA
+        </div>
+
+        <p>
+            © 2026 AI Nova. All Rights Reserved.
+        </p>
+
+        <p>
+            Designed with HTML & CSS
+        </p>
+
+
+    </footer>
+
+</body>
+
+</html>

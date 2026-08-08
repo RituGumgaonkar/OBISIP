@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #172033;
+    background: #f7f9fc;
+}
+
+/* Navigation */
+
+header {
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #3157d5;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #172033;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #3157d5;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+
+    background:
+        radial-gradient(circle at top left, #dce7ff, transparent 35%),
+        radial-gradient(circle at bottom right, #e8ddff, transparent 35%),
+        #f7f9fc;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.tagline,
+.section-heading p,
+.section-label,
+.contact > p {
+    color: #3157d5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #3157d5;
+}
+
+.hero-text {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    font-size: 18px;
+    color: #5c667a;
+}
+
+/* Buttons */
+
+.cta-button {
+    display: inline-block;
+    text-decoration: none;
+    background: #3157d5;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    background: #2445b5;
+}
+
+/* Features */
+
+.features {
+    max-width: 1150px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin-bottom: 55px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #667085;
+}
+
+/* About */
+
+.about {
+    background: #172033;
+    color: white;
+    padding: 100px 25px;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.about p:not(.section-label) {
+    max-width: 700px;
+    color: #c7cedd;
+    margin-bottom: 30px;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    padding: 100px 25px;
+    background: #ffffff;
+}
+
+.contact h2 {
+    font-size: 45px;
+    margin-bottom: 35px;
+}
+
+/* Footer */
+
+footer {
+    background: #101624;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aeb6c6;
+    margin: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .contact h2 {
+        font-size: 35px;
+    }
+
+    .about h2 {
+        font-size: 38px;
+    }
+}
